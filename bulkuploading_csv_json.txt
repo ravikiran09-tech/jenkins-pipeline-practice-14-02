@@ -1,0 +1,33 @@
+PUT file://D:\sample_bulkdata*.csv @my_csv_stage AUTO_COMPRESS=TRUE;
+D:\sample_bulkdata
+
+C:\Users\ravik\OneDrive\Documents\bulkdata
+
+"C:\Users\ravik\OneDrive\Documents\bulkdata"
+"C:\Users\ravik\OneDrive\Documents\bulkdata\contacts1.csv"
+
+C:\Users\ravik\Downloads\data-load-internal
+
+C:\Users\ravik\Downloads\data-load-internal
+
+PUT file:///C:\Users\ravik\OneDrive\Documents\bulkdata*.csv @my_csv_stage AUTO_COMPRESS=TRUE;
+C:\Users\ravik\OneDrive\Documents\bulkdata
+"C:\Users\ravik\OneDrive\Documents\empdata"
+
+PUT file://C:\Users\ravik\OneDrive\Documents\empdata\*.csv @empstage AUTO_COMPRESS=TRUE;
+C:\Users\ravik\OneDrive\Documents\empdata
+
+PUT file://C:\Users\ravik\OneDrive\Documents\JSON_bulkupload.json @my_json_stage AUTO_COMPRESS=TRUE;
+	   C:\Users\ravik\OneDrive\Documents\JSON_bulkupload
+PUT file://C:\Users\ravik\Downloads\example_2.json @qsnstage AUTO_COMPRESS=TRUE;
+
+"C:\Users\ravik\OneDrive\Documents\JSON_bulkupload\contacts.json"
+"C:\Users\ravik\Downloads\pets.json"
+
+PUT file://C:\Users\ravik\Downloads\sample.json @customerstage AUTO_COMPRESS=TRUE;
+
+"C:\Users\ravik\Downloads\Author.json"
+"C:\Users\ravik\Downloads\sample.json"
+
+
+
